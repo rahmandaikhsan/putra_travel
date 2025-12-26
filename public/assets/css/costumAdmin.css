@@ -1,0 +1,66 @@
+/* Sidebar */
+/* Link utama */
+.sidebar-link {
+    color: #ffffff !important;
+  }
+  
+  /* Submenu item */
+  .sidebar-item {
+    color: #ffffff !important;
+    background: none !important;
+    padding: .5rem 1rem;
+    display: block;
+    position: relative;
+    text-decoration: none !important;
+  }
+  
+  /* === ANIMASI UNDERLINE SUBMENU === */
+  .sidebar-item::after {
+    content: '';
+    position: absolute;
+    bottom: 5px;
+    left: 1rem;
+    width: 0;
+    height: 2px;
+    background-color: #ffffff;
+    transition: width 0.3s ease-in-out;
+  }
+  
+  .sidebar-item:hover::after {
+    width: calc(100% - 2rem);
+  }
+  
+  /* === ANIMASI UNDERLINE MENU UTAMA === */
+  .sidebar-link span {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .sidebar-link span::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #ffffff;
+    transition: width 0.3s ease-in-out;
+  }
+  
+  .sidebar-link:hover span::after {
+    width: 100%;
+  }
+  
+  /* Hindari double underline utk submenu */
+  /* NONAKTIFKAN underline hanya utk submenu (sidebar-item), bukan semua nav-link */
+  .collapse-inner .sidebar-item::after {
+    bottom: 5px;
+  }
+  
+  
+  /* Hover tidak ubah background */
+  .sidebar-item:hover,
+  .sidebar-link:hover {
+    color: #ffffff !important;
+    background: none !important;
+  }

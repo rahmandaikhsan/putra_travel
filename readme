@@ -1,0 +1,8 @@
+tbl_supir (1)───(1) tbl_mobil
+tbl_mobil (1)───(n) tbl_jadwal
+tbl_supir (1)───(n) tbl_jadwal
+tbl_rute (1)───(n) tbl_jadwal
+tbl_jadwal (1)───(n) tbl_pemesanan
+tbl_pemesanan (1)───(n) tbl_penumpang
+tbl_pemesanan (1)───(1) tbl_pembayaran
+tbl_users (1)───(n) tbl_pemesanan
